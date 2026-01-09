@@ -48,7 +48,7 @@
     "drizzle-orm": "^0.28.2",
     "lucia": "^3.0.0",
     "lucide-react": "^0.261.0",
-    "next": "14.0.3",
+    "next": "14.2.35",
     "next-themes": "^0.2.1",
     "pusher-http-edge": "^0.4.0",
     "pusher-js": "^8.3.0",
@@ -58,7 +58,7 @@
     "server-only": "^0.0.1",
     "superjson": "^1.13.1",
     "tailwind-merge": "^1.14.0",
-    "zod": "^3.21.4"
+    "zod": "^3.22.3"
   },
   "devDependencies": {
     "@ducanh2912/next-pwa": "^9.4.0",
